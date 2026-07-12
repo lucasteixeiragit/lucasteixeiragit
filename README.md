@@ -13,7 +13,7 @@
 ```
 
 ```
-Desenvolvedor focado na construção de aplicações robustas com Java e Python.
+Desenvolvedor focado na construção de aplicações.
 Busco o equilíbrio entre um backend sólido e uma interface funcional com JavaScript, HTML e CSS.
 Este perfil é o registro da minha evolução técnica e dos projetos que desenvolvo para resolver problemas reais
 
